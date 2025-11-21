@@ -15,5 +15,10 @@ requests>=2.31.0
 
 python-multipart
 
+# Image processing dependencies
+Pillow>=9.0.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+
 # Frontend dependencies
 streamlit
